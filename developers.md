@@ -2,12 +2,12 @@
 
 The following items should be checked by the main release developer (DK, presently) as the steps are done. Once a CRAN release is made, they should all be unchecked.
 
-* [ ] look at `DESCRIPTION` and `NEWS` carefully. In `DESCRIPTION`, is the version number higher than that on CRAN, and is the the same as today's date? In `NEWS`, are new items listed in `NEWS`?
-* [ ] examine `cran-comments.md` and think about whether things need to be updated (e.g. `NUMBER` of packages). **IMPORTANT** it's not clear to DK whether we are meant to alter this file, or whether ``devtools::release`` is meant to do that.
-* [ ] build and check locally
-* [ ] rebuild and recheck `oce` and `ocedata` locally
-* [ ] (DK only): rebuild OAR textbook
-* [ ] ``rhub::check()``
+* [x] look at `DESCRIPTION` and `NEWS` carefully. In `DESCRIPTION`, is the version number higher than that on CRAN, and is the the same as today's date? In `NEWS`, are new items listed in `NEWS`?
+* [x] examine `cran-comments.md` and think about whether things need to be updated (e.g. `NUMBER` of packages). **IMPORTANT** it's not clear to DK whether we are meant to alter this file, or whether ``devtools::release`` is meant to do that.
+* [x] build and check locally
+* [x] rebuild and recheck `oce` and `ocedata` locally
+* [x] (DK only): rebuild OAR textbook
+* [x] ``rhub::check()``
 * [ ] ``rhub::check_for_cran()``
 * [ ] ``devtools::build_win(version="R-release")
 * [ ] ``devtools::build_win(version="R-devel")
