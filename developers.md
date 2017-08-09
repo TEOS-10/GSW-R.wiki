@@ -9,8 +9,8 @@ The following items should be checked by the main release developer (DK, present
 * [x] (DK only): rebuild OAR textbook
 * [x] ``rhub::check()`` ... this takes about 5min
 * [ ] ``rhub::check_for_cran()`` ... this can take an hour, and you should be in an interactive session whilst doing it
-* [ ] ``devtools::build_win(version="R-release")`` ... the results usually get emailed back within an hour or two
-* [ ] ``devtools::build_win(version="R-devel")`` ... same timing as previous
-* [ ] think about all of the above, and give yourself time to decide if you *really* want to do a release. CRAN is not happy to get frequent updates, but if they say "ASAP", get a wiggle on.
+* [x] ``devtools::build_win(version="R-release")`` ... the results usually get emailed back within a half hour
+* [x] ``devtools::build_win(version="R-devel")`` ... same timing as previous
+* [ ] Think about all of the above. Be sure that no steps give errors. If there are warnings or notes, try to find a way to solve them, and start over from step 1. Give yourself time to decide if you *really* want to do a release. CRAN is not happy to get frequent updates, but if they say "ASAP", get a wiggle on.
 * [ ] release using ``devtools::release``. Note that this does a lot of testing and evaluation. You'll need to set aside an hour at the computer, to go through the steps.
 
