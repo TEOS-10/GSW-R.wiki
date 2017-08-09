@@ -9,8 +9,8 @@ The following items should be checked by the main release developer (DK, present
 * [x] (DK only): rebuild OAR textbook
 * [x] ``rhub::check()``
 * [ ] ``rhub::check_for_cran()``
-* [ ] ``devtools::build_win(version="R-release")
-* [ ] ``devtools::build_win(version="R-devel")
+* [ ] ``devtools::build_win(version="R-release")``
+* [ ] ``devtools::build_win(version="R-devel")``
 * [ ] think about all of the above, and give yourself time to decide if you *really* want to do a release. CRAN is not happy to get frequent updates, but if they say "ASAP", get a wiggle on.
 * [ ] release using ``devtools::release``. Note that this does a lot of testing and evaluation. You'll need to set aside an hour at the computer, to go through the steps.
 
