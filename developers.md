@@ -1,6 +1,6 @@
 # Checklist for CRAN release
 
-* [updating GSW R when GSW C changes](updating GSW R when GSW C changes)
+* [[updating GSW R when GSW C changes]]
 
 
 **NOTICE:** I submitted 1.0-5 on Aug 9, 2017.
