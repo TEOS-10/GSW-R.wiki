@@ -1,5 +1,8 @@
 # Checklist for CRAN release
 
+* [updating GSW R when GSW C changes](updating GSW R when GSW C changes)
+
+
 **NOTICE:** I submitted 1.0-5 on Aug 9, 2017.
 
 The following items should be checked by the main release developer (DK, presently) as the steps are done. Once a CRAN release is made, they should all be unchecked.
