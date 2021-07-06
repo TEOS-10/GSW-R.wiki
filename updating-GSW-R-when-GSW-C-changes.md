@@ -47,3 +47,5 @@ GSW_SAAR_DATA;
 2. Change several `ISNAN()` calls to `isnan()` calls.
 
 3. In the 1.0-5 to 1.0-6 transition, some functions changed their argument counts, so there will be contradictions between function descriptions in the `wrappers.c` and `gswteos-10.h` files.  This will be revealed by doing a test build at this stage.  So, the next step is to *analyse* the code, both to rectify these problems *and*, very importantly, to change the documentation so that users will not be blind-sided by the change.  In the 1.0-5 to 1.0-6 transition, the main change seems to be that both `gsw_p_from_z()` and `gsw_z_from_p()` gained two new parameters, named `geo_strf_dyn_height` and `sea_surface_geopotential`.  This required changing `R/gsw.R`, `src/wrappers.c` to handle and document the new parameters, and also changing the NEWS file to highlight this change.  This is a non-breaking change, in the sense that the defaults for these new parameters are zero, so the old test values still work.
+
+# Update docs (especially `man-roxygen/teos10template.R`, which will certainly need to be altered to refer to the files by hash-code, URL, date, etc).
